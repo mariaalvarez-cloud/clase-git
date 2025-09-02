@@ -136,6 +136,20 @@ git commit -m "Agrega el archivo README.md"
 
 
 
+\## Paso 10: Subir al repositorio remoto en GitHub
+
+
+
+Finalmente, subimos los cambios al repositorio remoto en GitHub.
+
+
+
+```bash
+
+git push -u origin main
+
+
+
 
 
 

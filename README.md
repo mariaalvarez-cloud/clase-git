@@ -50,3 +50,19 @@ cd Clase-Git
 
 
 
+\## Paso 4: Ejecutar el comando `ls`
+
+
+
+Se ejecutó el comando `ls` para listar las carpetas y asegurarse de que estábamos en el directorio correcto.
+
+
+
+```bash
+
+ls
+
+
+
+
+

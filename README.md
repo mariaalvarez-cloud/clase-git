@@ -34,3 +34,19 @@ git config --global user.email "maria.alvarez@sofka.com.co"
 
 
 
+\## Paso 3: Crear la carpeta `Clase-Git`
+
+
+
+Se creó la carpeta `Clase-Git` dentro del directorio `Documentos` para almacenar el repositorio local.
+
+
+
+```bash
+
+mkdir Clase-Git
+
+cd Clase-Git
+
+
+

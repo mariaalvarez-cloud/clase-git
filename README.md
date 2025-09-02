@@ -78,6 +78,20 @@ cd C:/Users/maria.alvarez/Documents
 
 
 
+\## Paso 6: Convertir la carpeta en un repositorio local de Git
+
+
+
+Se convirtió la carpeta `Clase-Git` en un repositorio Git local con el siguiente comando:
+
+
+
+```bash
+
+git init
+
+
+
 
 
 

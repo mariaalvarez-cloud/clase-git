@@ -64,5 +64,21 @@ ls
 
 
 
+\## Paso 5: Ejecutar el comando `cd` para ir a la carpeta `Documentos`
+
+
+
+Se utilizó el comando `cd` para navegar hasta el directorio `Documentos`.
+
+
+
+```bash
+
+cd C:/Users/maria.alvarez/Documents
+
+
+
+
+
 
 

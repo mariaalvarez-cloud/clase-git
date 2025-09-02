@@ -92,6 +92,20 @@ git init
 
 
 
+\## Paso 7: Usar el comando `git commit`
+
+
+
+Se utilizó el comando `git commit` para registrar los cambios realizados en el repositorio local.
+
+
+
+```bash
+
+git commit -m "Primer commit en el repositorio"
+
+
+
 
 
 

@@ -120,6 +120,22 @@ touch README.md
 
 
 
+\## Paso 9: Confirmar el archivo con `git add` y `git commit`
+
+
+
+Se agregó el archivo `README.md` al área de preparación con el comando `git add` y se guardaron los cambios con `git commit`.
+
+
+
+```bash
+
+git add README.md
+
+git commit -m "Agrega el archivo README.md"
+
+
+
 
 
 

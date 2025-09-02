@@ -106,6 +106,20 @@ git commit -m "Primer commit en el repositorio"
 
 
 
+\## Paso 8: Crear el archivo `README.md`
+
+
+
+Se creó el archivo `README.md` para documentar el proceso realizado en el repositorio.
+
+
+
+```bash
+
+touch README.md
+
+
+
 
 
 
